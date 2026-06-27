@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>1Hub Help Group | Free Blood Donation Support</title>
+    <meta name="description" content="1Hub Help Group connects blood donors, volunteers, and families in need. A free community service with no rent or service charge." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="1Hub Help Group home"><img src="logo.svg" alt="1Hub Help Group logo" /><span>1Hub Help Group</span></a>
+      <nav class="nav-links" aria-label="Main navigation"><a href="#work"><span>Mission</span></a><a href="#volunteer"><span>Join Network</span></a><a href="#donate"><span>Support Us</span></a><a href="#impact"><span>Results</span></a></nav>
+      <button class="header-action" type="button" data-open-join>Join Us</button>
+    </header>
+    <main id="home">
+      <section class="hero">
+        <div class="hero-visual" aria-hidden="true"><img src="hero-community.svg" alt="" /></div>
+        <div class="hero-effects" aria-hidden="true">
+          <span class="blood-drop drop-one"></span>
+          <span class="blood-drop drop-two"></span>
+          <span class="blood-drop drop-three"></span>
+          <svg class="heartbeat-line" viewBox="0 0 720 120" focusable="false">
+            <path class="heartbeat-glow" d="M0 64 H175 L205 64 L224 34 L253 94 L285 64 H378 L410 64 L431 46 L457 80 L490 64 H720" />
+            <path class="heartbeat-stroke" d="M0 64 H175 L205 64 L224 34 L253 94 L285 64 H378 L410 64 L431 46 L457 80 L490 64 H720" />
+          </svg>
+          <div class="pulse-orbit"><span></span></div>
+        </div>
+        <div class="hero-content">
+          <p class="eyebrow">Free blood donation support</p>
+          <h1>Connecting donors, volunteers, and families when every minute matters.</h1>
+          <p class="hero-copy">1Hub Help Group is a community service built to help people find blood support faster. We do not charge families for help, travel, rent, or coordination.</p>
+          <div class="hero-actions"><button class="button primary" type="button" data-open-join>Become a Volunteer</button><a class="button secondary" href="#donate">Support Our Work</a></div>
+          <div class="trust-strip" aria-label="Service promises"><span>No service charge</span><span>No rent charge</span><span>Community-first help</span></div>
+        </div>
+      </section>
+      <section class="section" id="work">
+        <div class="section-heading"><p class="eyebrow">What we do</p><h2>Simple, fast, human support for blood requests.</h2></div>
+        <div class="work-grid">
+          <article class="work-card"><span class="icon">+</span><h3>Find Blood Donors</h3><p>We connect urgent requests with available donors and local volunteers who can guide the family.</p></article>
+          <article class="work-card"><span class="icon">H</span><h3>Coordinate Help</h3><p>Volunteers help verify needs, share requests responsibly, and keep communication clear.</p></article>
+          <article class="work-card"><span class="icon">0</span><h3>Keep It Free</h3><p>Our blood-help service is free. We do not take rent, travel commission, or service fees from families.</p></article>
+        </div>
+      </section>
+      <section class="split-section" id="volunteer">
+        <div><p class="eyebrow">Join the mission</p><h2>Become a donor, volunteer, or local coordinator.</h2><p>More people connected means more lives reached. Share your city, blood group, and availability so the team can contact you during genuine needs.</p><ul class="check-list"><li>Help share verified blood requests</li><li>Guide families with calm and respect</li><li>Bring more donors into the network</li><li>Support camps, awareness, and follow-ups</li></ul></div>
+        <button class="button primary" type="button" data-open-join>Open Registration Form</button>
+        <div class="form-modal" id="joinModal" aria-hidden="true">
+          <div class="form-backdrop" data-close-join></div>
+          <div class="form-dialog" role="dialog" aria-modal="true" aria-labelledby="joinFormTitle">
+            <div class="form-dialog-head">
+              <div><p class="eyebrow">Registration</p><h3 id="joinFormTitle">1Hub Help Group donor and volunteer form</h3></div>
+              <button class="close-button" type="button" data-close-join aria-label="Close registration form">×</button>
+            </div>
+            <form class="panel-form donor-form" id="joinForm">
+          <label>Full name<input name="name" type="text" placeholder="Your name" required /></label>
+          <label>Mobile / WhatsApp number<input name="phone" type="tel" placeholder="+91 94500 39346" required /></label>
+          <label>Alternate contact number<input name="alternate" type="tel" placeholder="Optional" /></label>
+          <label>Age<input name="age" type="number" min="18" max="65" placeholder="18" /></label>
+          <label>Gender<select name="gender"><option value="">Select</option><option>Male</option><option>Female</option><option>Other</option><option>Prefer not to say</option></select></label>
+          <label>Blood group<select name="bloodGroup" required><option value="">Select blood group</option><option>A+</option><option>A-</option><option>B+</option><option>B-</option><option>AB+</option><option>AB-</option><option>O+</option><option>O-</option><option>I don’t know</option></select></label>
+          <label>City / Town<input name="city" type="text" placeholder="Your city" required /></label>
+          <label>District<select name="district" id="districtSelect"><option value="">Select district</option></select></label>
+          <label>State<select name="state" id="stateSelect" required><option value="">Select state</option></select></label>
+          <label class="wide">Full address / nearby area<textarea name="address" placeholder="Area, landmark, or nearby location"></textarea></label>
+          <label>Donated before?<select name="donatedBefore"><option value="">Select</option><option>Yes</option><option>No</option></select></label>
+          <label>Available in emergency?<select name="emergency"><option value="">Select</option><option>Yes</option><option>No</option><option>Depends on situation</option></select></label>
+          <label>Want to join as volunteer?<select name="volunteer"><option>Yes</option><option>No</option><option>Maybe later</option></select></label>
+          <label>WhatsApp group permission<select name="whatsappGroup"><option>Yes</option><option>No</option></select></label>
+          <label class="wide">Health information<textarea name="healthInfo" placeholder="Any important health information"></textarea></label>
+          <button class="button primary full" type="submit">Submit & Send on WhatsApp</button>
+          <p class="form-note" id="joinNote">Your details will be saved in our Google Form/Sheet and WhatsApp will open for sending a summary to 1Hub Help Group.</p>
+        </form>
+          </div>
+        </div>
+      </section>
+      <section class="donation-band" id="donate">
+        <div><p class="eyebrow">Donations</p><h2>Help us reach more people while keeping the service free.</h2><p>Donations can support phone calls, awareness posters, emergency coordination, camps, data management, and volunteer resources. Blood-help service remains free for families.</p></div>
+        <div class="donation-box"><h3>Donation Details</h3><p><strong>UPI ID:</strong> 8953238858@PTAXIS</p><p><strong>Account Name:</strong> 1Hub Help Group</p><p><strong>Purpose:</strong> Community blood-help support</p><a class="button secondary full" href="upi://pay?pa=8953238858@PTAXIS&pn=1Hub%20Help%20Group&cu=INR">Donate by UPI</a><p class="form-note">UPI is ready for donations. Please verify the name in your UPI app before sharing publicly.</p></div>
+      </section>
+      <section class="section impact-section" id="impact">
+        <div class="section-heading"><p class="eyebrow">Our impact</p><h2>Show people how many lives your group has touched.</h2></div>
+        <div class="impact-grid"><div class="impact-card"><strong id="helpedCount">0</strong><span>People helped</span></div><div class="impact-card"><strong id="donorCount">0</strong><span>Donors connected</span></div><div class="impact-card"><strong id="volunteerCount">0</strong><span>Volunteers joined</span></div></div>
+      </section>
+    </main>
+    <footer class="site-footer"><div><strong>1Hub Help Group</strong><p>Free blood donation support, powered by community volunteers.</p></div><div class="footer-links"><a href="tel:+919450039346">+91 94500 39346</a><a href="mailto:1hubhelpgroup@gmail.com">1hubhelpgroup@gmail.com</a></div></footer>
+    <script src="script.js"></script>
+  </body>
+</html>
